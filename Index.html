@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electrician and Plumbing Service</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, White, White);
+        color: white;
+    }
+
+    .header {
+        text-align: center;
+        padding: 20px 10px;
+        background: rgba(255,165,0,2);
+        border-bottom: 2px solid white;
+    }
+
+.shop-name {
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 0px;
+    color: white;
+    white-space: nowrap;
+}
+
+
+    .sub-text {
+        font-size: 15px;
+        font-weight: 600;
+        margin-bottom: 15px;
+        white-space: nowrap;
+    }
+
+    .profile-row {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .profile-row img {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        border: 2px solid white;
+        object-fit: cover;
+    }
+
+    .expert-text {
+        font-size: 20px;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        white-space: nowrap;
+    }
+
+    .btn-box {
+        text-align: center;
+        margin-top: 25px;
+    }
+
+    .btn {
+        background:  #25D366;
+        padding: 14px 22px;
+        border-radius: 8px;
+        color: white;
+        font-size: 18px;
+        text-decoration: none;
+        margin: 10px;
+        display: inline-block;
+    }
+
+    .call-btn {
+        background:  #25D366;
+    }
+
+    .service-section {
+        background:  #1E90FF;
+        padding: 20px;
+        margin: 20px;
+        border-radius: 10px;
+    }
+
+    .section-title {
+        font-size: 22px;
+        font-weight: bold;
+        margin-bottom: 10px;
+        border-bottom: 2px solid white;
+        display: inline-block;
+        padding-bottom: 4px;
+    }
+
+    ul {
+        font-size: 17px;
+        line-height: 28px;
+    }
+
+    /* GALLERY */
+    .gallery-box {
+        margin: 20px;
+        padding: 15px;
+        background: #1E90FF;
+        border-radius: 10px;
+        text-align: center;
+    }
+
+    .gallery-img {
+        width: 28%;
+        margin: 6px;
+        border-radius: 10px;
+        border: 2px solid white;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .gallery-img:hover {
+        transform: scale(1.1);
+    }
+
+    /* FULLSCREEN IMAGE */
+    #fullImgBox {
+        position: fixed;
+        background: rgba(0,0,0,0.9);
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        display: none;
+        justify-content: center;
+        align-items: center;
+        z-index: 999;
+    }
+
+    #fullImg {
+        width: 90%;
+        max-width: 450px;
+        border: 3px solid white;
+        border-radius: 10px;
+    }
+    
+    #closeBtn {
+        position: absolute;
+        top: 20px;
+        right: 25px;
+        font-size: 45px;
+        cursor: pointer;
+        color: white;
+    }
+
+    /* NEW REVIEW SYSTEM */
+    .review-box {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        max-width: 350px;
+        margin: 20px auto;
+        color: black;
+        box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    .stars {
+        font-size: 30px;
+        color: gold;
+        cursor: pointer;
+    }
+
+    .count-box {
+        margin-top: 15px;
+        font-size: 16px;
+        font-weight: bold;
+    }
+
+    .avg-rating {
+        margin-top: 10px;
+        font-size: 18px;
+        font-weight: bold;
+        color: #222;
+    }
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+
+    <div class="shop-name">ELECTRICIAN & PLUMBING SERVICE</div>
+
+    <div class="sub-text">24 x 7 Service available here</div>
+    <div class="sub-text">BANDRA ( W ) MUMBAI</div>
+
+    <div class="profile-row">
+        <img src="image1.jpg" alt="">
+        <div class="expert-text">Expert 👉 AJAY MAURYA</div>
+    </div>
+</div>
+
+<div class="btn-box">
+    <a class="btn" href="https://wa.me/7800036400?text=HELLO AJAY MAURYA⚙️">WhatsApp Now</a>
+    <a class="btn call-btn" href="tel:7800036400">Call Now</a>
+</div>
+
+<!-- SERVICES -->
+<div class="service-section">
+    <div class="section-title">Electrician Services</div>
+    <ul>
+        <li>Fan Repair & installing ⚙️</li>
+<li>Switch board reaper & installing ⚡️</li>
+<li>Diwali lights & home decorating ✨</li>
+        <li>House Wiring 🏠</li>
+        <li>Electric Short-Circuit Fault 💥</li>
+    </ul>
+</div>
+
+<div class="service-section">
+    <div class="section-title">Plumber Services</div>
+    <ul>
+        <li>Tap Repairing 🛠️</li>
+<li>New Tap installing 🚰</li>
+        <li>Wash Basin Installing🛁</li>
+<li>Shower reaper & installing🚿</li>
+<li>Flush tank reaper & installing 🚽🧻</li>
+    </ul>
+</div>
+
+<div class="service-section">
+    <div class="section-title">Carpenter Services</div>
+    <ul>
+        <li>Door Lock Reaper & installing 🗝️</li>
+        <li>Door Items reaper & installing 🚪</li>
+    </ul>
+</div>
+
+<!-- GALLERY -->
+<div class="gallery-box-grid">
+    <div class="section-title">Gallery</div><br>
+
+    <img src="image2.jpg" class="gallery-img" onclick="openFullImg(this.src)">
+<img src="image3.jpg" class="gallery-img" onclick="openFullImg(this.src)">
+<img src="image4.jpg" class="gallery-img" onclick="openFullImg(this.src)">
+<img src="image5.jpg" class="gallery-img" onclick="openFullImg(this.src)">
+    <img src="image6.jpg" class="gallery-img" onclick="openFullImg(this.src)">
+    <img src="image7.jpg" class="gallery-img" onclick="openFullImg(this.src)">
+<img src="image8.jpg" class="gallery-img" onclick="openFullImg(this.src)">
+    <img src="image9.jpg" class="gallery-img" onclick="openFullImg(this.src)">
+<img src="image10.jpg" class="gallery-img" onclick="openFullImg(this.src)">
+<img src="image11.jpg" class="gallery-img" onclick="openFullImg(this.src)">
+<img src="image12.jpg" class="gallery-img" onclick="openFullImg(this.src)">
+<img src="image13.jpg" class="gallery-img" onclick="openFullImg(this.src)">
+<img src="image14.jpg" class="gallery-img" onclick="openFullImg(this.src)">
+<img src="image15.jpg" class="gallery-img" onclick="openFullImg(this.src)">
+<img src="image16.jpg" class="gallery-img" onclick="openFullImg(this.src)">
+<img src="image17.jpg" class="gallery-img" onclick="openFullImg(this.src)">
+</div>
+
+<!-- FULL SCREEN ZOOM -->
+<div id="fullImgBox">
+    <span id="closeBtn" onclick="closeFullImg()">×</span>
+    <img id="fullImg">
+</div>
+
+<!-- NEW REVIEW SYSTEM -->
+<div class="review-box">
+    <h2>Customer Reviews</h2>
+
+    <div id="starContainer">
+        <span class="stars" onclick="rate(1)">★</span>
+        <span class="stars" onclick="rate(2)">★</span>
+        <span class="stars" onclick="rate(3)">★</span>
+        <span class="stars" onclick="rate(4)">★</span>
+        <span class="stars" onclick="rate(5)">★</span>
+    </div>
+
+    <div class="count-box">
+        Total Reviews: <span id="totalReviews">0</span>
+    </div>
+
+    <div class="avg-rating">
+        Average Rating: <span id="avgRating">0.0</span> ★
+    </div>
+</div>
+
+<script>
+function openFullImg(pic) {
+    document.getElementById("fullImgBox").style.display = "flex";
+    document.getElementById("fullImg").src = pic;
+}
+
+function closeFullImg() {
+    document.getElementById("fullImgBox").style.display = "none";
+}
+
+/* NEW REVIEW LOGIC */
+let totalReviews = 0;
+let totalStars = 0;
+
+function rate(stars) {
+    totalReviews++;
+    totalStars += stars;
+
+    document.getElementById("totalReviews").innerText = totalReviews;
+
+    let avg = (totalStars / totalReviews).toFixed(1);
+    document.getElementById("avgRating").innerText = avg;
+
+    alert("Thank you for your " + stars + " star review!");
+}
+</script>
+
+</body>
+</html>
